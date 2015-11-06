@@ -2,12 +2,12 @@ This project arises from a need to create a low-cost, web-based news channel to 
 
 There are 4 main web controllers to this system
 
-1. Content manager: allows privileged users to identify content, type, priority, duration, and location of news items to be displayed.
+1. **Content manager:** allows privileged users to identify content, type, priority, duration, and location of news items to be displayed.
 
-1. Scheduler: combs the database looking for valid content ready for display and develops the hot list for the content being queued
+1. **Scheduler:** combs the database looking for valid content ready for display and develops the hot list for the content being queued
 
-1.  Viewer: reads the hot list, calls the appropriate display service to display the next item and closes the display when the item show is over.
+1.  **Viewer:** reads the hot list, calls the appropriate display service to display the next item and closes the display when the item show is over.
 
-1. Administration: allows the overall control of the service
+1. **Administration:** allows the overall control of the service and generate a dashboard that summaries status and statistics.
 
 Although any browser can be used, this project is well suited for deployment of obsolete computers (like 9 yr old iMacs) as display devices for this project.
