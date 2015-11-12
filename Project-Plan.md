@@ -4,21 +4,21 @@
 
 # User Roles
 
-##  System administrator (admin)
+##  System administrator (`admin`)
 
 * Adds new users
 * Sets up support for new media types
 
-## News contributor (contrib)
+## News contributor (`contrib`)
 
 * Uploads content
 
-## Statistics and report generator (reporter)
+## Statistics and report generator (`reporter`)
 
 * Displays scheduling statistics
 * Displays viewing statistics
 
-## News viewer (guest)
+## News viewer (`guest`)
 
 * Views items in the current hot list
 
