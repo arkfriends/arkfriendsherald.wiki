@@ -5,13 +5,16 @@
 # User Roles
 
 * System administrator (admin)
+
 ** Adds new users
 ** Sets up support for new media types
 
 * News contributor (contrib)
+
 ** Uploads content
 
 * Statistics and report generator (reporter)
+
 ** Displays scheduling statistics
 ** Displays viewing statistics
 
